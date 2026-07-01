@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Yacht Maintenance",
+    "slug": "yacht-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to take photos of machinery and completed tasks.",
+        "NSPhotoLibraryUsageDescription": "Used to attach photos of machinery and completed tasks."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Used to attach photos of machinery and completed tasks.",
+          "cameraPermission": "Used to take photos of machinery and completed tasks."
+        }
+      ]
+    ]
+  }
+}
